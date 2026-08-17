@@ -1,0 +1,22 @@
+# URL del backend (sito Node.js su Render, es: https://tuo-sito.onrender.com)
+backend-url: "https://il-tuo-sito.onrender.com"
+
+# Token segreto condiviso tra plugin e backend (header x-api-key)
+api-token: "CAMBIA_QUESTO_TOKEN"
+
+# Ogni quanti secondi inviare la posizione dei giocatori
+update-interval-seconds: 2
+
+# URL pubblico del sito, mostrato ai giocatori con /map
+website-url: "https://il-tuo-sito.onrender.com"
+
+# Identificativo del server (utile se in futuro piu' server condividono lo stesso backend)
+server-id: "server1"
+
+tiles:
+  # Mondo da mappare
+  world: "world"
+  # Ogni quanti secondi caricare le tile "sporche" verso il backend
+  upload-interval-seconds: 10
+  # Raggio (in blocchi) della scansione iniziale intorno allo spawn
+  initial-scan-radius: 2000

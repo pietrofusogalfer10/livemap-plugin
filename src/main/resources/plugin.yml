@@ -1,0 +1,20 @@
+name: LiveMap
+version: '1.0.0'
+main: it.livemap.plugin.LiveMapPlugin
+api-version: '1.20'
+author: LiveMap
+description: Invia dati del server verso una mappa live esterna (sito web)
+
+commands:
+  map:
+    description: Mostra il link alla mappa live
+    usage: /map
+    permission: livemap.use
+
+permissions:
+  livemap.use:
+    description: Permette di usare /map
+    default: true
+  livemap.admin:
+    description: Permesso amministrativo LiveMap (riservato per usi futuri)
+    default: op
